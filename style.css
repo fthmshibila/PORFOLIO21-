@@ -1,0 +1,284 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    border: none;
+    outline: none;
+    box-sizing: border-box;
+}
+
+:root{
+    --bg-color: #080808;
+    --second-bg-color: #121212;
+    --text-color: #fff;
+    --main-color: orange;
+}
+
+html{
+    overflow-x: hidden;
+}
+
+body{
+    background-color: var(--bg-color);
+    font-family:"Poppins", sans-serif;
+    color: var(--text-color);
+}
+
+.container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 5%;
+    position: fixed;
+    width: 100%;
+    background: var(--second-bg-color);
+    z-index: 100;
+}
+
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: var(--main-color);
+    text-decoration: none;
+}
+
+.navbar{
+    display: flex;
+}
+
+.navbar a{
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 1.5rem;
+    transition: color 0.3s;
+}
+
+.navbar a:hover, .navbar a.active{
+    color: var(--main-color);
+}
+
+#menu-icon{
+    display: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.home{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 100px; 
+    min-height: 100vh;
+    gap: 2rem;
+}
+
+.home-img img{
+    width: 250px;
+    height: 300px;
+    border-radius: 100%;
+     box-shadow: 0 0 20px var(--text-color);
+}
+.home-img img:hover{
+    transform: scale(1.1);
+
+}
+
+.home-content{
+    max-width: 600px;
+}
+
+.home-content h1{
+    font-size: 4rem;
+    font-family: fantasy;
+}
+
+.home-content .name{
+    color: var(--main-color);
+}
+
+.home-content h3{
+    font-size: 1.5rem;
+    margin: 1rem 0;
+}
+
+.social-icon a{
+    color: var(--text-color);
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: color 0.3s;
+}
+
+.social-icon a:hover{
+    color: var(--main-color);
+}
+
+
+.about{
+    padding: 5rem 10%;
+    background-color: var(--second-bg-color);
+}
+
+.am{
+    font-size: 2.5rem;
+    color: var(--main-color);
+}
+
+.about p{
+    margin-top: 1rem;
+    line-height: 1.6;
+}
+
+.skill-section{
+    padding: 5rem 10%;
+}
+
+.skill-section h2{
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--main-color);
+}
+
+.skill-container{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.skill{
+    background-color: var(--second-bg-color);
+    padding: 1.5rem;
+    border-radius: 10px;
+    flex: 1 1 30%;
+    min-width: 250px;
+    text-align: center;
+}
+
+.skill img{
+    width: 50px;
+    height: 50px;
+    margin-bottom: 1rem;
+}
+
+.skill h3{
+    margin: 0.5rem 0;
+    font-size: 1.2rem;
+    color: var(--main-color);
+}
+
+.skill p{
+    font-size: 0.9rem;
+    line-height: 1.4;
+}
+
+
+.project{
+    padding: 5rem 10%;
+    background-color: var(--second-bg-color);
+}
+
+.mainproject h2{
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: var(--main-color);
+}
+
+.task{
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.task img{
+    width: 350px;
+    height: 250px;
+    border-radius: 8px;
+    object-fit: cover;
+    transition: transform 0.1s ease;
+}
+.task img:hover{
+    transform: scale(1.05);
+     
+}
+
+
+.contact{
+    padding: 5rem 10%;
+}
+.contact h2{
+    color: var(--main-color);
+}
+
+.connect{
+    background-color: var(--second-bg-color);
+    padding: 2rem;
+    border-radius: 10px;
+    width: 60%;
+    margin: auto;
+}
+
+.connect input, .connect textarea{
+    width: 100%;
+    padding: 0.8rem;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    background: #1c1c1c;
+    color: var(--text-color);
+}
+
+.connect .button{
+    background-color: var(--main-color);
+    color: #fff;
+    padding: 0.8rem 1.5rem;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+.connect .button:hover{
+    background-color: darkorange;
+}
+@media screen and (max-width: 480px){
+    .home-img img{
+        width: 80%;
+    }
+    .home-content h1{
+        font-size: 2rem;
+    }
+    .home-content h3{
+        font-size: 1.2rem;
+    }
+    .task img{
+        width: 100%;
+        height: auto;
+    }
+    .skill{
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 350px){
+    .home-content h1{
+        font-size: 1.5rem;
+    }
+    .home-content h3{
+        font-size: 1rem;
+    }
+    .skill-section h2, .mainproject h2{
+        font-size: 1.5rem;
+    }
+    .connect{
+        width: 95%;
+        padding: 1rem;
+    }
+}
+
+
+
+
+
+
+
+
